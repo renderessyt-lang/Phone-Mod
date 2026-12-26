@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "strengthphone",
+  "version": "${version}",
+  "name": "StrengthPhone X",
+  "description": "A sleek modern smartphone interface for Minecraft multiplayer.",
+  "authors": ["StrengthPhone X team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.strengthphone.client.StrengthPhoneClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
