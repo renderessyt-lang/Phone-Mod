@@ -17,7 +17,7 @@ public final class StrengthPhoneClient implements ClientModInitializer {
                 "key.strengthphone.open",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_P,
-                "category.strengthphone"
+                new net.minecraft.client.option.KeyBinding.Category(net.minecraft.util.Identifier.of("strengthphone", "general"))
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {

@@ -40,17 +40,17 @@ public final class PhoneScreen extends Screen {
         int top = Math.max(16, (height - 420) / 2);
 
         if (page == Page.HOME) {
-            addRenderableWidget(ButtonWidget.builder(Text.literal("✉  Messages"), b -> {
+            addDrawableChild(ButtonWidget.builder(Text.literal("✉  Messages"), b -> {
                 page = Page.MESSAGES; rebuildWidgets();
             }).dimensions(left + 24, top + 150, 252, 34).build());
-            addRenderableWidget(ButtonWidget.builder(Text.literal("◎  Contacts"), b -> {
+            addDrawableChild(ButtonWidget.builder(Text.literal("◎  Contacts"), b -> {
                 page = Page.CONTACTS; rebuildWidgets();
             }).dimensions(left + 24, top + 192, 120, 34).build());
-            addRenderableWidget(ButtonWidget.builder(Text.literal("⚙  Settings"), b -> {
+            addDrawableChild(ButtonWidget.builder(Text.literal("⚙  Settings"), b -> {
                 page = Page.SETTINGS; rebuildWidgets();
             }).dimensions(left + 156, top + 192, 120, 34).build());
         } else {
-            addRenderableWidget(ButtonWidget.builder(Text.literal("‹  Home"), b -> {
+            addDrawableChild(ButtonWidget.builder(Text.literal("‹  Home"), b -> {
                 page = Page.HOME; rebuildWidgets();
             }).dimensions(left + 18, top + 52, 90, 26).build());
 
@@ -67,7 +67,7 @@ public final class PhoneScreen extends Screen {
                 message.setMaxLength(240);
                 addDrawableChild(message);
 
-                addRenderableWidget(ButtonWidget.builder(Text.literal("Send via server"), b -> sendMessage())
+                addDrawableChild(ButtonWidget.builder(Text.literal("Send via server"), b -> sendMessage())
                         .dimensions(left + 24, top + 258, 252, 32).build());
             }
         }
